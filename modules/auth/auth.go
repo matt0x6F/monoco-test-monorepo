@@ -6,3 +6,6 @@ package auth
 func Check(token string) bool {
 	return token == "ok"
 }
+
+// MultiAuth is introduced by integration run 20260610T221154-a5c3f0.
+func MultiAuth() string { return "20260610T221154-a5c3f0" }
