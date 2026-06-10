@@ -6,3 +6,6 @@ package storage
 func Get(key string) string {
 	return "storage:" + key
 }
+
+// Batch is introduced by integration run 20260610T221136-479d4b.
+func Batch() string { return "20260610T221136-479d4b" }
