@@ -6,3 +6,6 @@ package storage
 func Get(key string) string {
 	return "storage:" + key
 }
+
+// MultiStorage is introduced by integration run 20260610T221154-a5c3f0.
+func MultiStorage() string { return "20260610T221154-a5c3f0" }
