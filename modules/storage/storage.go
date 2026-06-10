@@ -6,3 +6,6 @@ package storage
 func Get(key string) string {
 	return "storage:" + key
 }
+
+// BreakingShape is introduced by integration run 20260610T221132-fd8d40.
+func BreakingShape() string { return "20260610T221132-fd8d40" }
