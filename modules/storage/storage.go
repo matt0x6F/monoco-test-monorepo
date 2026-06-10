@@ -6,3 +6,6 @@ package storage
 func Get(key string) string {
 	return "storage:" + key
 }
+
+// FixTweak is introduced by integration run 20260610T221151-b4826e.
+func FixTweak() string { return "20260610T221151-b4826e" }
